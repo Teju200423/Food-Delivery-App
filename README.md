@@ -77,7 +77,7 @@ npm start
 
 ### 👨‍💻 Author
 
-**Vivekkannamreddy** - Full Stack Developer of the Food Delivery App
+**KetireddyTeja** - Full Stack Developer of the Food Delivery App
 
 <br>
 
